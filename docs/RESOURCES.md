@@ -1,15 +1,16 @@
-<b>Forest Fires:</b> https://www.wri.org/insights/global-trends-forest-fires
+**Forest Fires:** https://www.wri.org/insights/global-trends-forest-fires
 
-<b>Forest Canopy</b>
+**Forest Canopy**
 https://www.earthdata.nasa.gov/news/feature-articles/new-gedi-data-product-provides-estimates-forest-canopy-complexity (edited)
 
-<b>Global Trends of Forest Loss Due to Fire From 2001 to 2019</b>; March 4 2022
+**Global Trends of Forest Loss Due to Fire From 2001 to 2019**; March 4 2022
 This paper shows lots of examples of how to show data as well as where to get data from.
 https://www.frontiersin.org/journals/remote-sensing/articles/10.3389/frsen.2022.825190/full
 
-<b>Deforestation Statistics: Global Data, Rates, and Trends [2025-2026]</b>
+**Deforestation Statistics: Global Data, Rates, and Trends [2025-2026]**
 https://continuuiti.com/blog/deforestation-statistics/
-<b>Key Deforestation Statistics [2025-2026]</b>
+
+**Key Deforestation Statistics [2025-2026]**
 These are the headline figures from the most recent data releases:
 - 4.14 billion hectares of forest remain globally, covering 32% of the world’s land area (FAO FRA 2025).
 - 6.7 million hectares of tropical primary forest lost in 2024, the highest annual total on record (Global Forest Watch / WRI).
@@ -20,7 +21,7 @@ These are the headline figures from the most recent data releases:
 - 3.1 gigatonnes CO2 released from tropical deforestation and forest fires in 2024, exceeding India’s total annual emissions (Global Forest Watch).
 - 11% of global greenhouse gas emissions come from deforestation (IPCC Sixth Assessment Report).
 
-<b>Nature Monitoring Designed for Action</b>
+**Nature Monitoring Designed for Action**
 https://globalnaturewatch.org
 Global Nature Watch offers the latest data, technology and tools that empower people everywhere to better protect forests and natural ecosystems.
 https://globalnaturewatch.org/map/?menu=eyJkYXRhc2V0Q2F0ZWdvcnkiOiJmb3Jlc3RDaGFuZ2UiLCJtZW51U2VjdGlvbiI6ImRhdGFzZXRzIn0%3D
