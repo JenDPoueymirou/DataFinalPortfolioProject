@@ -5,3 +5,4 @@ __pycache__/
 .vscode/
 data/raw/*.csv.DS_Store
 .DS_Store
+Data/emission_fao_full_2002_2024.csv
