@@ -1,6 +1,6 @@
 # Forest Fires Capstone — Montesinho Natural Park, Portugal
 
-TEPP Phase 2 capstone project: a full EDA-to-dashboard analysis of the Forest Fires
+Capstone project: a full EDA-to-dashboard analysis of the Forest Fires
 dataset (Cortez & Morais, 2007), asking whether weather and seasonal conditions can
 predict how large a wildfire will grow.
 
